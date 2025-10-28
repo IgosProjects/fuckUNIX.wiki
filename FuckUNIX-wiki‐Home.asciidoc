@@ -1,0 +1,6 @@
+## What is fuckUNIX
+fuckUNIX is a OS made to break every unix regulation possible, just like Bill Gates did back in the dos days.
+fuckUNIX is based on the FrOS kernel tho it has been heavly modifed.
+
+## How to make apps for fuckUNIX
+Its simple really you dont i mean a function in the kernel counts as a app but for now until i add proper userspace there is no app support.
